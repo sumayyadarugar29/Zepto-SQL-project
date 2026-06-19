@@ -1,4 +1,4 @@
-# Zepto Productt Data - SQL Analysis Project
+# Zepto Product Data - SQL Analysis Project
 📌 Project Overview
 
 This project involves end-to-end SQL-based data cleaning and analysis on a real-world Zepto product dataset. The goal was to explore product pricing, discount patterns, inventory availability, and category-level insights to support data-driven business decisions.
